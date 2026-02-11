@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://etchedlaw.netlify.app/</loc><priority>1.0</priority></url>
+  <url><loc>https://etchedlaw.netlify.app/tools</loc><priority>0.9</priority></url>
+  <url><loc>https://etchedlaw.netlify.app/blog</loc><priority>0.8</priority></url>
+  <url><loc>https://etchedlaw.netlify.app/about</loc><priority>0.7</priority></url>
+  <url><loc>https://etchedlaw.netlify.app/tools/legal-glossary</loc><priority>0.9</priority></url>
+  <url><loc>https://etchedlaw.netlify.app/tools/nda-generator</loc><priority>0.8</priority></url>
+  <url><loc>https://etchedlaw.netlify.app/tools/llc-operating-agreement</loc><priority>0.8</priority></url>
+  <url><loc>https://etchedlaw.netlify.app/tools/freelance-contract-generator</loc><priority>0.8</priority></url>
+  <url><loc>https://etchedlaw.netlify.app/tools/privacy-policy-generator</loc><priority>0.8</priority></url>
+  <url><loc>https://etchedlaw.netlify.app/tools/terms-of-service-generator</loc><priority>0.8</priority></url>
+  <url><loc>https://etchedlaw.netlify.app/tools/cookie-policy-generator</loc><priority>0.7</priority></url>
+  <url><loc>https://etchedlaw.netlify.app/tools/non-compete-agreement</loc><priority>0.7</priority></url>
+  <url><loc>https://etchedlaw.netlify.app/tools/employment-offer-letter</loc><priority>0.7</priority></url>
+  <url><loc>https://etchedlaw.netlify.app/tools/independent-contractor-agreement</loc><priority>0.7</priority></url>
+  <url><loc>https://etchedlaw.netlify.app/tools/cease-and-desist</loc><priority>0.7</priority></url>
+  <url><loc>https://etchedlaw.netlify.app/tools/power-of-attorney</loc><priority>0.7</priority></url>
+  <url><loc>https://etchedlaw.netlify.app/tools/small-claims-calculator</loc><priority>0.7</priority></url>
+  <url><loc>https://etchedlaw.netlify.app/tools/statute-of-limitations</loc><priority>0.7</priority></url>
+  <url><loc>https://etchedlaw.netlify.app/tools/legal-fee-estimator</loc><priority>0.7</priority></url>
+  <url><loc>https://etchedlaw.netlify.app/tools/court-filing-fee-calculator</loc><priority>0.7</priority></url>
+  <url><loc>https://etchedlaw.netlify.app/tools/child-support-estimator</loc><priority>0.7</priority></url>
+  <url><loc>https://etchedlaw.netlify.app/tools/divorce-cost-calculator</loc><priority>0.7</priority></url>
+  <url><loc>https://etchedlaw.netlify.app/tools/will-checklist-generator</loc><priority>0.7</priority></url>
+  <url><loc>https://etchedlaw.netlify.app/tools/lease-agreement-builder</loc><priority>0.7</priority></url>
+  <url><loc>https://etchedlaw.netlify.app/tools/eviction-notice-generator</loc><priority>0.7</priority></url>
+  <url><loc>https://etchedlaw.netlify.app/tools/business-name-checker</loc><priority>0.7</priority></url>
+  <url><loc>https://etchedlaw.netlify.app/tools/trademark-search-guide</loc><priority>0.7</priority></url>
+  <url><loc>https://etchedlaw.netlify.app/tools/patent-timeline-calculator</loc><priority>0.7</priority></url>
+  <url><loc>https://etchedlaw.netlify.app/tools/law-school-calculator</loc><priority>0.7</priority></url>
+  <url><loc>https://etchedlaw.netlify.app/blog/complete-guide-to-ndas</loc><priority>0.7</priority></url>
+  <url><loc>https://etchedlaw.netlify.app/blog/starting-an-llc</loc><priority>0.7</priority></url>
+  <url><loc>https://etchedlaw.netlify.app/blog/understanding-privacy-laws</loc><priority>0.7</priority></url>
+  <url><loc>https://etchedlaw.netlify.app/blog/freelance-contracts-guide</loc><priority>0.7</priority></url>
+  <url><loc>https://etchedlaw.netlify.app/blog/small-claims-court-guide</loc><priority>0.7</priority></url>
+</urlset>
